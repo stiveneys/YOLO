@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permission": {
+    "skill": {
+      "*": "allow",                    // 允许所有技能
+      "dilithium_reference": "allow", // 明确允许特定技能
+      "autoupdate": "allow",
+    }
+  }
+}
