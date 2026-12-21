@@ -1,3 +1,23 @@
+基于opencode架构的格密码形式化证明及报告撰写驱动器
+====================================================
+
+本项目在 lattice-estimator 基础上组织 OpenCode 配置、格密码安全性分析脚本与报告技能模板，支持围绕 Dilithium/ML-DSA 等方案开展可复核的参数评估和报告撰写。
+
+主要内容
+--------
+
+- ``.opencode/skills/``：安全性分析与报告撰写技能及模板。
+- ``dilithium_analyzer.sage``：Dilithium 参数分析与评估脚本。
+- ``estimator/``：LWE、NTRU、SIS 等格困难问题的安全性估算实现。
+- ``docs/``：基础项目文档。
+
+当前仓库包含格密码安全性估算与报告生成材料。安全性估算不等同于形式化证明，具体结论应以实际 SageMath 运行结果和相应证明、复核材料为准。
+
+来源与许可
+----------
+
+基础 estimator 来自 `malb/lattice-estimator <https://github.com/malb/lattice-estimator>`__，原项目采用 LGPLv3+ 许可证。以下为原项目说明。
+
 Security Estimates for Lattice Problems
 =======================================
 
