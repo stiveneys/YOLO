@@ -10,6 +10,7 @@
 - ``dilithium_analyzer.sage``：Dilithium 参数分析与评估脚本。
 - ``estimator/``：LWE、NTRU、SIS 等格困难问题的安全性估算实现。
 - ``docs/``：基础项目文档。
+- ``contributions/openkylin-docs/``：openKylin 文档修改建议、两个分支的补丁和本地验证说明（尚未向社区提交）。
 
 当前仓库包含格密码安全性估算与报告生成材料。安全性估算不等同于形式化证明，具体结论应以实际 SageMath 运行结果和相应证明、复核材料为准。
 
